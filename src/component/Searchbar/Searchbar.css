@@ -1,0 +1,25 @@
+.search-input{
+    margin: 1.5rem 0;
+    width: 15rem;
+    display:flex;
+    justify-content: flex-start;
+    align-items: center;
+    cursor: pointer;
+    
+}
+.search-input input{
+    max-width:100%;
+    padding: 4px;
+    width: 100%;
+    margin-top:5px;
+    background-color:#10141E;
+    outline:none;
+    border: none;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+.search-input img{
+    height: 15px;
+    padding-top: 5px;
+}

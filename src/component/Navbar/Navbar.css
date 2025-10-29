@@ -1,0 +1,27 @@
+.nav-section{
+    height: 90vh;
+    margin-top: 2rem;
+    background-color:rgb(48, 54, 67);
+    border-radius: 10px;
+    padding:1rem;
+    display:flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    
+    
+}
+.nav-icon{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 20px;
+}
+.nav-icon img{
+    margin-bottom: 10px;
+}
+.icon-avatar img{
+    width: 20px;
+    height: 20px;
+}
